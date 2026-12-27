@@ -1,5 +1,5 @@
 .br
-                                                                              \fRProgramm: \fB/root/fbfax/fbfax\fR, V: \fB0.10411 \fR
+                                                                              \fRProgramm: \fB/root/fbfax/fbfax\fR, V: \fB0.10413 \fR
 .br
 \fBOptionen, die nicht gespeichert werden (aktueller Wert in Klammern): \fR
 .br
@@ -74,5 +74,7 @@
 \fB -l, --log <zahl>\fR: protokolliert ausfuehrlich in Datei '\fB/var/log/fbfax.log\fR' (sonst knapper) (\fB0\fR)
 .br
 \fB -cm, --cronminuten <string>\fR: alle wieviel Minuten soll \fBfbfax\fR ueber crontab aufgerufen werden (0=gar nicht), anstatt  ('\fB0\fR')
+.br
+\fB -cr, --cronrechner <string>\fR: kommagetrennte Kurz-Rechnernamen (vor dem ersten Punkt), auf denen der Crontab-Eintrag selbst gepflegt wird ('\fBlinux1\fR')
 .br
 \fB -autoakt, --autoaktual <zahl>\fR: Programm automatisch aktualisieren (\fB1\fR)

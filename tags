@@ -797,6 +797,7 @@ T_Programm_automatisch_aktualisieren	./kons.h	/^	T_Programm_automatisch_aktualis
 T_Progvers	./kons.h	/^	T_Progvers,$/;"	e	enum:Tkons_
 T_Quelldateien_in	./kons.h	/^	T_Quelldateien_in,$/;"	e	enum:Tkons_
 T_Quelle	./kons.h	/^	T_Quelle,$/;"	e	enum:Tkons_
+T_Rechnernamen_fuer_Cron_Selbstverwaltung	./kons.h	/^	T_Rechnernamen_fuer_Cron_Selbstverwaltung,$/;"	e	enum:Tkons_
 T_Rueckmeldung	./kons.h	/^  T_Rueckmeldung,$/;"	e	enum:Tkons_
 T_Samba_muesste_installiert_werden_soll_ich	./kons.h	/^	T_Samba_muesste_installiert_werden_soll_ich,$/;"	e	enum:Tkons_
 T_Soll_die_SuSEfirewall_bearbeitet_werden	./kons.h	/^	T_Soll_die_SuSEfirewall_bearbeitet_werden,$/;"	e	enum:Tkons_
@@ -857,10 +858,13 @@ T_cm_k	./kons.h	/^	T_cm_k,$/;"	e	enum:Tkons_
 T_confdat_lies_Datei	./kons.h	/^	T_confdat_lies_Datei,$/;"	e	enum:Tkons_
 T_confdat_lies_Erfolg	./kons.h	/^	T_confdat_lies_Erfolg,$/;"	e	enum:Tkons_
 T_confdat_lies_Misserfolg	./kons.h	/^	T_confdat_lies_Misserfolg,$/;"	e	enum:Tkons_
+T_cr_k	./kons.h	/^	T_cr_k,$/;"	e	enum:Tkons_
 T_cronminuten_l	./kons.h	/^	T_cronminuten_l,$/;"	e	enum:Tkons_
+T_cronrechner_l	./kons.h	/^	T_cronrechner_l,$/;"	e	enum:Tkons_
 T_cronzuplanen	./kons.h	/^	T_cronzuplanen,$/;"	e	enum:Tkons_
 T_datei	./kons.h	/^	T_datei,$/;"	e	enum:Tkons_
 T_datei_l	./fbfax.h	/^	T_datei_l,$/;"	e	enum:T_
+T_dateivgl	./kons.h	/^	T_dateivgl,$/;"	e	enum:Tkons_
 T_doinst	./kons.h	/^	T_doinst,$/;"	e	enum:Tkons_
 T_dszahl_l	./fbfax.h	/^	T_dszahl_l,$/;"	e	enum:T_
 T_dt_k	./fbfax.h	/^	T_dt_k,$/;"	e	enum:T_
@@ -1380,7 +1384,7 @@ daemon_reload	./kons.cpp	/^void servc::daemon_reload(int obverb\/*=0*\/, int obl
 data	./faxophone.h	/^	void (*data)(struct capi_connection *connection, _cmsg capi_message);$/;"	m	struct:capi_connection
 date_time	./call.h	/^	gchar *date_time;$/;"	m	struct:call
 datei	./fbfax.h	/^		string datei; \/\/ zu faxende (in Spool zu stellende) Datei$/;"	m	class:hhcl
-dateivgl	./kons.cpp	/^int dateivgl(const string& d1, const string& d2,uchar obzeit\/*=0*\/)$/;"	f
+dateivgl	./kons.cpp	/^int dateivgl(const string& d1, const string& d2,uchar obzeit\/*=0*\/,int obverb\/*=0*\/, int oblog\/*=0*\/)$/;"	f
 dblau	./kons.cpp	/^			*const dblau="\\e[0;34;1;47m", *const blau="\\e[1;34m", *const violett="\\e[0;35m", *const hviolett="\\e[1;35m",$/;"	v
 dcpt	./kons.h	/^    DWORD dcpt;$/;"	m	struct:hcl
 deb	./kons.h	/^enum lsysen:uchar {usys,sus,deb,fed};$/;"	e	enum:lsysen
@@ -1426,7 +1430,7 @@ elem2	./kons.h	/^    elem2(){};$/;"	f	struct:elem2
 elem2	./kons.h	/^struct elem2$/;"	s
 elem3	./kons.h	/^    elem3(string pfad, const struct stat *sbp, int& tflag, const struct FTW *ftwp, string lnk,const struct stat& lst):$/;"	f	struct:elem3
 elem3	./kons.h	/^struct elem3$/;"	s
-elemzahl	./kons.h	499;"	d
+elemzahl	./kons.h	503;"	d
 elemzahlT	./kons.h	/^template<typename T> size_t elemzahlT(T& v){return sizeof(v)\/sizeof(*v);}$/;"	f
 emit_authenticate	./appobject-emit.c	/^void emit_authenticate(struct auth_data *auth_data)$/;"	f
 emit_connection_established	./appobject-emit.c	/^void emit_connection_established(struct capi_connection *connection)$/;"	f
@@ -1812,6 +1816,7 @@ net_shutdown	./network.c	/^void net_shutdown(void)$/;"	f
 net_state	./net_monitor.c	/^static inline gchar *net_state(gboolean state)$/;"	f	file:
 network_authenticate	./network.c	/^void network_authenticate(gboolean auth_set, struct auth_data *auth_data)$/;"	f
 network_authenticate_cb	./network.c	/^static gboolean network_authenticate_cb(SoupMessage *msg, SoupAuth *auth, gboolean retrying, gpointer user_data)$/;"	f	file:
+network_new_message	./network.c	/^SoupMessage *network_new_message(const gchar *method, const gchar *uri_string)$/;"	f
 neufind	./kons.h	111;"	d
 neurf	./fbfax.cpp	/^void hhcl::neurf()$/;"	f	class:hhcl
 ngvz	./fbfax.h	/^		string ngvz; \/\/ Nichtgefaxt-Verzeichnis (Gescheiterte)$/;"	m	class:hhcl
@@ -1832,7 +1837,7 @@ obenabled	./kons.h	/^		int obenabled=0;$/;"	m	struct:servc
 oberreicht	./kons.cpp	/^int perfcl::oberreicht(unsigned long sek)$/;"	f	class:perfcl
 obfehlt	./kons.cpp	/^int linst_cl::obfehlt(const string& prog,int obverb,int oblog)$/;"	f	class:linst_cl
 obfragz	./kons.h	/^		const uchar* obfragz; \/\/ Zeiger auf Variable, die ggf. mit 1 bezeichnet, dass Option in rueckfragen abgefragt werden soll;$/;"	m	struct:optcl
-obfstream	./kons.h	1058;"	d
+obfstream	./kons.h	1062;"	d
 obgelesen	./kons.h	/^	uchar obgelesen;$/;"	m	struct:confdcl
 obhilfe	./kons.h	/^    uchar obhilfe=0;      \/\/ Hilfe anzeigen: 1=kurze Hilfe, 2=lange Hilfe, 3=Standardhilfe$/;"	m	struct:hcl
 oblgschreib	./kons.h	/^    uchar oblgschreib=0; \/\/ Konfigurationsdatei seitens der Sprache voraussichtlich schreiben$/;"	m	struct:hcl
@@ -2164,7 +2169,7 @@ type	./faxophone.h	/^	enum session_type type;$/;"	m	struct:capi_connection	typer
 uchar	./kons.h	/^typedef unsigned char uchar; \/\/ 1 Byte$/;"	t
 udpr	./kons.h	/^ string udpr;   \/\/ Befehl zum direkten Deinstallieren$/;"	m	struct:linst_cl
 uebers	./kons.h	/^		stringstream uebers; \/\/ Ueberschrift fuer Verarbeitungslauf$/;"	m	struct:hcl
-uebersichtlich	./kons.cpp	5763;"	d	file:
+uebersichtlich	./kons.cpp	5819;"	d	file:
 uint16_t	./faxophone.h	/^typedef unsigned short uint16_t;$/;"	t
 uint32_t	./faxophone.h	/^typedef unsigned int uint32_t;$/;"	t
 ull	./kons.h	/^typedef unsigned long long ull;$/;"	t
@@ -2185,7 +2190,7 @@ usr	./fbfax.h	/^		string usr;$/;"	m	class:hhcl
 usr_lib64_vz	./kons.h	/^		string usr_lib64_vz;$/;"	m	struct:lsyscl
 usys	./kons.h	/^enum lsysen:uchar {usys,sus,deb,fed};$/;"	e	enum:lsysen
 uypr	./kons.h	/^ string uypr;   \/\/ Befehl zum Deinstallieren ueber das Installationssystem ohne Rueckfrage$/;"	m	struct:linst_cl
-vagenau	./kons.cpp	1393;"	d	file:
+vagenau	./kons.cpp	1401;"	d	file:
 vector_incl	./kons.h	32;"	d
 verarbeit	./kons.cpp	/^int find3cl::verarbeit(const char *fpath, const struct stat *sb, int tflag, struct FTW *ftwbuf)$/;"	f	class:find3cl
 verarbeitkonf	./kons.cpp	/^void hcl::verarbeitkonf()$/;"	f	class:hcl

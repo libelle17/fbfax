@@ -1,5 +1,5 @@
 .br
-                                                                              \fRProgramm: \fB/root/fbfax/fbfax\fR, V: \fB0.10411 \fR
+                                                                              \fRProgramm: \fB/root/fbfax/fbfax\fR, V: \fB0.10413 \fR
 .br
 \fBOptions which are not saved (current value in parentheses): \fR
 .br
@@ -74,5 +74,7 @@
 \fB -l, --log <zahl>\fR: put detailed logs in file '\fB/var/log/fbfax.log\fR' (otherwise shorter) (\fB0\fR)
 .br
 \fB -cm, --cronminutes <string>\fR: every how many minutes shall \fBfbfax\fR be called in crontab (0=not at all), instead of  ('\fB0\fR')
+.br
+\fB -cr, --cronhosts <string>\fR: comma-separated short host names (before the first dot) on which the crontab entry is self-maintained ('\fBlinux1\fR')
 .br
 \fB -autoupd, --autoupdate <zahl>\fR: Update program automatically (\fB1\fR)
